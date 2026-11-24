@@ -170,7 +170,8 @@ def social(url, icon, name):
 SOCIALS = social(LINKEDIN_URL, 'i-linkedin', 'LinkedIn') + social(YOUTUBE_URL, 'i-youtube', 'YouTube') + social(INSTAGRAM_URL, 'i-instagram', 'Instagram')
 def short_title(t):
     return re.split(r'(?<=[?]) |:', t)[0]
-FOOT_POSTS = ''.join('<a href="blog-' + x['slug'] + '.html">' + short_title(x['title']) + '</a>' for x in POSTS[:2])
+# Footer keeps labels short: a link to the newest article rather than long post titles
+FOOT_POSTS = ('<a href="blog-' + POSTS[0]['slug'] + '.html">Latest article</a>') if POSTS else ''
 FOOT_NOCODE = '<a href="blog-what-is-no-code.html">What is no-code?</a>' if any(x['slug'] == 'what-is-no-code' for x in POSTS) else ''
 FOOTER = FOOTER.replace('@@FOOT_POSTS@@', FOOT_POSTS).replace('@@FOOT_NOCODE@@', FOOT_NOCODE).replace('@@NL@@', NEWSLETTER_WEBHOOK).replace('@@YT@@', YOUTUBE_URL).replace('@@YTA@@', YT_ATTRS).replace('@@SOCIALS@@', SOCIALS)
 
