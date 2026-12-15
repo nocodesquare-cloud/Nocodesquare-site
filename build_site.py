@@ -680,7 +680,7 @@ page('cohort.html', 'Cohort', 'cohort.html',
   hero('cohort', 'copper', 'copper', crumb(HOME, (None, 'Cohort')), 'Become skilled in <i>AI automation.</i>', 'The AI Automation Cohort is a guided, live program where you learn by building working automation systems. No coding needed, and no experience with the tools required.', COUNTDOWN + APPLY_COHORT)
   + '''<section class="sheet"><div class="frame"><div class="stats">
       <div data-fee-switch><b data-fee-amount aria-live="polite">@@FEE@@</b><span class="caps">Cohort fee</span>''' + FEE_TABS + '''</div>
-      <div class="on"><b>4-6 weeks</b><span class="caps">Guided learning and building</span></div>
+      <div class="on"><b>60 days</b><span class="caps">Guided learning and building</span></div>
       <div><b>Live</b><span class="caps">Sessions and assignments</span></div>
     </div></div></section>'''
   + sheet('light', '<span class="tag">What you get</span><h2 class="big">Learn it <i>by building it.</i></h2>', '''<dl class="defs">
